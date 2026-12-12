@@ -1,0 +1,326 @@
+[
+  {
+    "packageName": "Royal North Indian Feast",
+    "cuisine": "North Indian",
+    "category": "Veg",
+    "pricePerPlate": 550,
+    "minimumGuests": 100,
+    "itemsIncluded": [
+      "Paneer Tikka",
+      "Hara Bhara Kabab",
+      "Dal Makhani",
+      "Shahi Paneer",
+      "Butter Naan",
+      "Jeera Rice",
+      "Boondi Raita",
+      "Gulab Jamun"
+    ]
+  },
+  {
+    "packageName": "South Indian Traditional",
+    "cuisine": "South Indian",
+    "category": "Veg",
+    "pricePerPlate": 380,
+    "minimumGuests": 50,
+    "itemsIncluded": [
+      "Masala Dosa",
+      "Idli Sambar",
+      "Medu Vada",
+      "Pongal",
+      "Coconut and Tomato Chutney",
+      "Curd Rice",
+      "Filter Coffee",
+      "Semiya Payasam"
+    ]
+  },
+  {
+    "packageName": "Grand Wedding Buffet",
+    "cuisine": "Multi-Cuisine",
+    "category": "Veg",
+    "pricePerPlate": 850,
+    "minimumGuests": 200,
+    "itemsIncluded": [
+      "Sweet Corn Soup",
+      "Veg Manchurian",
+      "Paneer Butter Masala",
+      "Veg Dum Biryani",
+      "Assorted Indian Breads",
+      "Pasta in Red Sauce",
+      "Fresh Green Salad",
+      "Vanilla Ice Cream with Brownie"
+    ]
+  },
+  {
+    "packageName": "Classic Gujarati Thali",
+    "cuisine": "Gujarati",
+    "category": "Veg",
+    "pricePerPlate": 420,
+    "minimumGuests": 75,
+    "itemsIncluded": [
+      "Khaman Dhokla",
+      "Khandvi",
+      "Undhiyu",
+      "Gujarati Dal",
+      "Phulka Rotli",
+      "Masala Chaas",
+      "Kesar Shrikhand"
+    ]
+  },
+  {
+    "packageName": "Street Food Carnival",
+    "cuisine": "Indian Street Food",
+    "category": "Veg",
+    "pricePerPlate": 320,
+    "minimumGuests": 50,
+    "itemsIncluded": [
+      "Pani Puri",
+      "Dahi Papdi Chaat",
+      "Pav Bhaji",
+      "Aloo Tikki Chaat",
+      "Veg Momos",
+      "Hot Jalebi",
+      "Kulhad Masala Chai"
+    ]
+  },
+  {
+    "packageName": "Italian Pasta and Pizza",
+    "cuisine": "Italian",
+    "category": "Veg",
+    "pricePerPlate": 620,
+    "minimumGuests": 40,
+    "itemsIncluded": [
+      "Minestrone Soup",
+      "Margherita Pizza",
+      "Creamy Alfredo Penne",
+      "Pesto Fusilli",
+      "Cheesy Garlic Bread",
+      "Caesar Salad",
+      "Tiramisu"
+    ]
+  },
+  {
+    "packageName": "Oriental Wok Special",
+    "cuisine": "Chinese",
+    "category": "Veg",
+    "pricePerPlate": 480,
+    "minimumGuests": 60,
+    "itemsIncluded": [
+      "Hot and Sour Soup",
+      "Veg Spring Rolls",
+      "Crispy Honey Chilli Potato",
+      "Veg Hakka Noodles",
+      "Chilli Paneer Gravy",
+      "Schezwan Fried Rice",
+      "Date Pancake with Ice Cream"
+    ]
+  },
+  {
+    "packageName": "Corporate Executive Lunch",
+    "cuisine": "Continental",
+    "category": "Veg",
+    "pricePerPlate": 500,
+    "minimumGuests": 30,
+    "itemsIncluded": [
+      "Cream of Mushroom Soup",
+      "Herb Grilled Vegetables",
+      "Baked Mac and Cheese",
+      "Herb Butter Rice",
+      "Dinner Rolls",
+      "Fresh Fruit Salad",
+      "Chocolate Fudge Brownie"
+    ]
+  },
+  {
+    "packageName": "Rajasthani Royal Dal Baati",
+    "cuisine": "Rajasthani",
+    "category": "Veg",
+    "pricePerPlate": 460,
+    "minimumGuests": 120,
+    "itemsIncluded": [
+      "Mirchi Vada",
+      "Dal Baati Churma",
+      "Gatte ki Sabzi",
+      "Ker Sangri",
+      "Bajra Roti with Ghee",
+      "Garlic Chutney",
+      "Moong Dal Halwa"
+    ]
+  },
+  {
+    "packageName": "Punjabi Celebration",
+    "cuisine": "Punjabi",
+    "category": "Veg",
+    "pricePerPlate": 590,
+    "minimumGuests": 150,
+    "itemsIncluded": [
+      "Paneer Amritsari",
+      "Amritsari Kulcha",
+      "Chole Masala",
+      "Sarson ka Saag",
+      "Makki di Roti",
+      "Sweet Punjabi Lassi",
+      "Gajar Halwa"
+    ]
+  },
+  {
+    "packageName": "Festive Maharashtrian",
+    "cuisine": "Maharashtrian",
+    "category": "Veg",
+    "pricePerPlate": 400,
+    "minimumGuests": 100,
+    "itemsIncluded": [
+      "Kothimbir Vadi",
+      "Batata Vada",
+      "Puran Poli",
+      "Katachi Aamti",
+      "Masale Bhat",
+      "Koshimbir Salad",
+      "Solkadhi"
+    ]
+  },
+  {
+    "packageName": "Bengali Bhog Special",
+    "cuisine": "Bengali",
+    "category": "Veg",
+    "pricePerPlate": 540,
+    "minimumGuests": 60,
+    "itemsIncluded": [
+      "Beguni Fry",
+      "Luchi and Cholar Dal",
+      "Aloo Posto",
+      "Dhokar Dalna",
+      "Basanti Pulao",
+      "Tomato Khejur Chutney",
+      "Mishti Doi and Rosogolla"
+    ]
+  },
+  {
+    "packageName": "Kashmiri Wazwan Feast",
+    "cuisine": "Kashmiri",
+    "category": "Veg",
+    "pricePerPlate": 680,
+    "minimumGuests": 120,
+    "itemsIncluded": [
+      "Kashmiri Kahwa",
+      "Nadru Yakhni",
+      "Dum Aloo Kashmiri",
+      "Paneer Chaman",
+      "Sheermal Bread",
+      "Zafrani Pulao",
+      "Shahi Phirni"
+    ]
+  },
+  {
+    "packageName": "Mediterranean Mezze Platter",
+    "cuisine": "Mediterranean",
+    "category": "Veg",
+    "pricePerPlate": 640,
+    "minimumGuests": 40,
+    "itemsIncluded": [
+      "Classic Hummus and Pita",
+      "Crispy Falafel",
+      "Baba Ganoush",
+      "Greek Feta Salad",
+      "Herbed Couscous",
+      "Grilled Halloumi Skewers",
+      "Pistachio Baklava"
+    ]
+  },
+  {
+    "packageName": "Coastal Seafood Curry",
+    "cuisine": "Coastal",
+    "category": "Non-Veg",
+    "pricePerPlate": 720,
+    "minimumGuests": 80,
+    "itemsIncluded": [
+      "Pepper Rasam",
+      "Masala Fish Fry",
+      "Malabar Prawn Curry",
+      "Crispy Appam",
+      "Neer Dosa",
+      "Steamed Matta Rice",
+      "Tender Coconut Pudding"
+    ]
+  },
+  {
+    "packageName": "Mughlai Shahi Non-Veg Feast",
+    "cuisine": "Mughlai",
+    "category": "Non-Veg",
+    "pricePerPlate": 780,
+    "minimumGuests": 100,
+    "itemsIncluded": [
+      "Chicken Tikka",
+      "Mutton Seekh Kabab",
+      "Butter Chicken",
+      "Mutton Rogan Josh",
+      "Garlic Naan",
+      "Chicken Dum Biryani",
+      "Boondi Raita",
+      "Shahi Tukda"
+    ]
+  },
+  {
+    "packageName": "Hyderabadi Nizam Non-Veg",
+    "cuisine": "Hyderabadi",
+    "category": "Non-Veg",
+    "pricePerPlate": 740,
+    "minimumGuests": 80,
+    "itemsIncluded": [
+      "Chicken 65",
+      "Mutton Haleem",
+      "Hyderabadi Chicken Biryani",
+      "Mirchi ka Salan",
+      "Mutton Korma",
+      "Rumali Roti",
+      "Double ka Meetha"
+    ]
+  },
+  {
+    "packageName": "Tandoori Kabab and Curry",
+    "cuisine": "North Indian",
+    "category": "Non-Veg",
+    "pricePerPlate": 690,
+    "minimumGuests": 50,
+    "itemsIncluded": [
+      "Tandoori Chicken",
+      "Chicken Malai Tikka",
+      "Fish Amritsari",
+      "Mutton Galouti Kabab",
+      "Dal Tadka",
+      "Butter Naan",
+      "Mint Chutney"
+    ]
+  },
+  {
+    "packageName": "Punjabi Non-Veg Celebration",
+    "cuisine": "Punjabi",
+    "category": "Non-Veg",
+    "pricePerPlate": 660,
+    "minimumGuests": 60,
+    "itemsIncluded": [
+      "Amritsari Fish Fry",
+      "Chicken Tikka Masala",
+      "Kadai Chicken",
+      "Punjabi Mutton Curry",
+      "Jeera Rice",
+      "Tandoori Roti",
+      "Sweet Lassi"
+    ]
+  },
+  {
+    "packageName": "Continental Non-Veg Grill",
+    "cuisine": "Continental",
+    "category": "Non-Veg",
+    "pricePerPlate": 820,
+    "minimumGuests": 40,
+    "itemsIncluded": [
+      "Chicken Clear Soup",
+      "Herb Roast Chicken",
+      "Grilled Fish Lemon Butter",
+      "Chicken Alfredo Pasta",
+      "Garlic Bread",
+      "Caesar Salad",
+      "Chocolate Brownie"
+    ]
+  }
+]
